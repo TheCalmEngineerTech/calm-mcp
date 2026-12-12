@@ -1,0 +1,5 @@
+{
+  "checkout-api": {"status": "degraded", "error_rate": "4.2%", "p95_ms": 1830, "last_deploy": "12 min ago"},
+  "auth-service": {"status": "healthy", "error_rate": "0.1%", "p95_ms": 240, "last_deploy": "2 days ago"},
+  "orders-db": {"status": "healthy", "error_rate": "0.0%", "p95_ms": 12, "last_deploy": "9 days ago"}
+}
