@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "calm-ops": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "server.ops_server"]
+    }
+  }
+}
